@@ -35,4 +35,4 @@ All experiments are implemented using Google Colab notebooks.
 
 ## Author
 
-Deep Learning Practical Work
+Vanshika Agrawal
